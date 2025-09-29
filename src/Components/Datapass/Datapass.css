@@ -1,0 +1,9 @@
+.row{
+  display: flex;
+
+  margin: 10px;
+
+}
+.col{
+  justify-content: space-around;
+}
